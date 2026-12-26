@@ -1,18 +1,13 @@
+# 构建/运行时产物
+out/
 *.exe
-*.zip
 *.ini
-extracted/
-wrong_v01_archive/
-disasm.txt
-strings_vma.txt
-symbols.json
-*.bak
-card_dump.png
-card_rc.txt
-ss_dbg.txt
-ulw_rc.txt
-stm_dbg.txt
-mini_out.txt
+# 逆向/开发残留归档（仅本地，不入库）
+research/
+# 运行时生成（源码运行场景落在 src/ 或脚本目录）
 pptglass_pre.wav
 pptglass_end.wav
 dbg_tr.txt
+# 杂项
+*.zip
+*.bak

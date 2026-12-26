@@ -12,10 +12,10 @@ from ctypes import c_void_p, c_int, c_uint
 u = ctypes.windll.user32
 u.SetProcessDPIAware()
 
-EXE   = r"D:\pywin\PPTGlass\PPTGlass.exe"
-INIP  = r"D:\pywin\PPTGlass\PPTGlass.ini"
-ALARM1= r"D:\pywin\PPTGlass\alarm1.wav"
-ALARM2= r"D:\pywin\PPTGlass\alarm2.wav"
+EXE   = r"D:\pywin\PPTGlass\out\PPTGlass.exe"
+INIP  = r"D:\pywin\PPTGlass\out\PPTGlass.ini"
+ALARM1= r"D:\pywin\PPTGlass\sounds\alarm1.wav"
+ALARM2= r"D:\pywin\PPTGlass\sounds\alarm2.wav"
 VER   = "1.2.0"  # 与源码 ptVer 保持一致（每次发布同步更新）
 MSG_NEW = "测试超时提醒语"
 

@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """真实鼠标 E2E：设置窗改限时（空闲 + 计时中两种场景）"""
-import sys, time, ctypes
+import os, sys, time, ctypes
 from ctypes import wintypes
-sys.path.insert(0, r"D:\pywin\PPTGlass")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import uitest as U
 
 u = U.u
