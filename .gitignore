@@ -1,9 +1,9 @@
 # 构建/运行时产物
-out/
+dist/
 *.exe
 *.ini
 # 逆向/开发残留归档（仅本地，不入库）
-research/
+archive/
 # 运行时生成（源码运行场景落在 src/ 或脚本目录）
 pptglass_pre.wav
 pptglass_end.wav

@@ -1,4 +1,4 @@
-﻿; PPTGlass.ahk — PPT沙漏（PPTGlass）现代版 v1.2.0
+﻿; PPTGlass.ahk — PPT沙漏（PPTGlass）现代版 v1.2.1
 ; 功能：PPT/WPS 放映自动开始/停止倒计时、手动计时、预铃（声音+弹窗）、限时到点
 ; （声音+超时正计时+闪红）、暂停/继续、音量调节（设置窗内，退出还原）、自动隐藏、
 ; 开机自启、ini 记忆（exe 同目录）、托盘/右键菜单。
@@ -6,7 +6,7 @@
 ; （圆角卡片、渐变数字、沙漏插画），设置窗为浅色主题；到点/预铃弹窗位于屏幕顶部、
 ; 与计时卡同高居中。
 ;@Ahk2Exe-SetName PPT沙漏 pptglass
-;@Ahk2Exe-SetVersion 1.2.0
+;@Ahk2Exe-SetVersion 1.2.1
 ;@Ahk2Exe-SetDescription PPT沙漏
 ;@Ahk2Exe-SetCopyright Copyright (c) 2026 zougsh
 ; --- embedded resources (声音文件：优先 exe 同目录，写不进去则退回 TEMP) ---
@@ -154,7 +154,7 @@ DllCall("gdiplus\GdipCreateBitmapFromScan0", "int", CW, "int", CH, "int", 0, "in
 DllCall("gdiplus\GdipGetImageGraphicsContext", "ptr", gBmp, "ptr*", gGfx := 0)
 DllCall("gdiplus\GdipSetSmoothingMode", "ptr", gGfx, "int", 4)
 DllCall("gdiplus\GdipSetTextRenderingHint", "ptr", gGfx, "int", 4)
-ptVer := "1.2.0"  ; 每次发布 +1：个位先加、满 10 进位（如 1.0.9 -> 1.1.0）
+ptVer := "1.2.1"  ; 每次发布 +1：个位先加、满 10 进位（如 1.0.9 -> 1.1.0）
 ; 图标对比版自标识：exe 名为 PPTGlass_iconN.exe 时，各处显示"·图标N"
 ptIconNo := ""
 RegExMatch(A_ScriptName, "i)PPTGlass_icon(\d+)\.exe", m)
