@@ -16,7 +16,7 @@ EXE   = r"D:\pywin\PPTGlass\PPTGlass.exe"
 INIP  = r"D:\pywin\PPTGlass\PPTGlass.ini"
 ALARM1= r"D:\pywin\PPTGlass\alarm1.wav"
 ALARM2= r"D:\pywin\PPTGlass\alarm2.wav"
-VER   = "1.1.9"  # 与源码 ptVer 保持一致（每次发布同步更新）
+VER   = "1.2.0"  # 与源码 ptVer 保持一致（每次发布同步更新）
 MSG_NEW = "测试超时提醒语"
 
 WM_SETTEXT=0x000C; WM_GETTEXT=0x000D; WM_CLOSE=0x0010
